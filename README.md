@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Abhinav Rao!
+# Hi there 👋 I'm Abhinav!
 
 🎓 **Student | Developer | Open Source Enthusiast**
 
