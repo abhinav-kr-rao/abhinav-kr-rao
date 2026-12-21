@@ -1,7 +1,3 @@
-# Hi there 👋 I'm Abhinav!
-
-🎓 **Student | Developer | Open Source Enthusiast**
-
 ---
 
 ## 🚀 About Me
