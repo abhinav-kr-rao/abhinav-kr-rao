@@ -6,11 +6,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate student developer with a love for **JavaScript, Java, React, Node.js, Next.js, and SQL**. I thrive on building impactful projects, collaborating in the open-source community, and exploring the frontiers of **AI**.
-
-- 🌱 Currently learning: Advanced JavaScript, AI algorithms, and building scalable full-stack apps.
-- 🤝 Always excited to connect with fellow developers and contribute to open source!
-- 💡 I believe in the power of tech for community building & solving real-world problems.
+Hi, I'm Abhinav—a full-stack and systems-minded software engineer from **IIT Kharagpur**. I build fast web apps (Next.js, TypeScript), resilient backends and ETL pipelines (FastAPI, Spring Boot, Node.js), and low-level tools in Rust and C. When I’m not shipping projects or exploring OS/networking internals, you’ll find me solving problems on LeetCode and Codeforces.
 
 ---
 
